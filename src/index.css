@@ -33,6 +33,14 @@ ul > li {
   text-align: center;
 }
 
+a,
+a:active,
+a:hover,
+a:focus {
+  clear: black;
+  text-decoration: none;
+}
+
 .card {
   border: solid 1px #999;
   border-radius: 8px;
@@ -63,6 +71,10 @@ td {
 
 tr > td {
   padding: 10px;
+}
+
+tr:hover {
+  background-color: yellow;
 }
 
 td.id {
